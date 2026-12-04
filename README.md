@@ -4,7 +4,7 @@ Repository ini berisi material analisis untuk proyek akhir (*Project Based Learn
 
 ## Anggota Kelompok 10 (Kelas A26)
 1. **Aditiya Abimanyu** — NIM: `3337260061`
-2. **`[Nama Anggota 2]`** — NIM: `[Isi NIM]`
+2. **Fakhri Nauval** — NIM: `3337260011`
 3. **Khoiruman Kholid** — NIM: `3337260106`
 4. **`[Nama Anggota 4]`** — NIM: `[Isi NIM]`
 5. **`[Nama Anggota 5]`** — NIM: `[Isi NIM]`
