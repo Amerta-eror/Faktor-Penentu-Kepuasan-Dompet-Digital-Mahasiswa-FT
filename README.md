@@ -5,7 +5,7 @@ Material Analisis PBL Statistika - Faktor Penentu Kepuasan Dompet Digital Mahasi
 Repository ini berisi material analisis untuk proyek akhir (*Project Based Learning*) mata kuliah **Statistika**, Program Studi Informatika, Fakultas Teknik, Universitas Sultan Ageng Tirtayasa.
 
 ## Anggota Kelompok (Kelas A26)
-1. **Aditiya Abimanyu** — NIM: `[Isi NIM]`
+1. **Aditiya Abimanyu** — NIM: `3337260061`
 2. **`[Nama Anggota 2]`** — NIM: `[Isi NIM]`
 3. **`[Nama Anggota 3]`** — NIM: `[Isi NIM]`
 4. **`[Nama Anggota 4]`** — NIM: `[Isi NIM]`
