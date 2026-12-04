@@ -30,4 +30,4 @@ Repository ini berisi material analisis untuk proyek akhir (*Project Based Learn
 ## Cara Menjalankan Kode
 1. Buka file `analisis_regresi.ipynb` melalui Google Colab.
 2. Unggah file `data_survei.csv` ke direktori sesi Colab.
-3. Jalankan seluruh sel (*Runtime $\rightarrow$ Run all*).
+3. Jalankan seluruh sel (*Run all*).
