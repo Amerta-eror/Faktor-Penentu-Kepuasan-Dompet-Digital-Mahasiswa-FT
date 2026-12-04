@@ -1,5 +1,4 @@
-<img width="959" height="599" alt="image" src="https://github.com/user-attachments/assets/0b3a7334-d016-4abf-9711-eace0541848c" /># Faktor Penentu Kepuasan Dompet Digital Mahasiswa Teknik
-
+# Faktor Penentu Kepuasan Dompet Digital Mahasiswa Teknik
 Repository ini berisi material analisis untuk proyek akhir (*Project Based Learning*) mata kuliah **Statistika**, Program Studi Informatika, Fakultas Teknik, Universitas Sultan Ageng Tirtayasa.
 
 ## Anggota Kelompok 10 (Kelas A26)
