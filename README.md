@@ -1,4 +1,4 @@
-# Faktor Penentu Kepuasan Dompet Digital Mahasiswa Teknik
+<img width="959" height="599" alt="image" src="https://github.com/user-attachments/assets/0b3a7334-d016-4abf-9711-eace0541848c" /># Faktor Penentu Kepuasan Dompet Digital Mahasiswa Teknik
 
 Repository ini berisi material analisis untuk proyek akhir (*Project Based Learning*) mata kuliah **Statistika**, Program Studi Informatika, Fakultas Teknik, Universitas Sultan Ageng Tirtayasa.
 
@@ -6,7 +6,7 @@ Repository ini berisi material analisis untuk proyek akhir (*Project Based Learn
 1. **Aditiya Abimanyu** — NIM: `3337260061`
 2. **Fakhri Nauval** — NIM: `3337260011`
 3. **Khoiruman Kholid** — NIM: `3337260106`
-4. **`[Nama Anggota 4]`** — NIM: `[Isi NIM]`
+4. **Husnul Fahri** — NIM: `3337260022`
 5. **`[Nama Anggota 5]`** — NIM: `[Isi NIM]`
 
 ## Struktur Material Analisis
