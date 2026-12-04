@@ -6,7 +6,7 @@ Repository ini berisi material analisis untuk proyek akhir (*Project Based Learn
 2. **Fakhri Nauval** — NIM: `3337260011`
 3. **Khoiruman Kholid** — NIM: `3337260106`
 4. **Husnul Fahri** — NIM: `3337260022`
-5. **`[Nama Anggota 5]`** — NIM: `[Isi NIM]`
+5. **Muhamad Syafik Athalariq** — NIM: `3337260029`
 
 ## Struktur Material Analisis
 * `kuesioner_penelitian.pdf` : Instrumen kuesioner online (Google Form) dengan 15 butir pernyataan skala Likert 1–5.
