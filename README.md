@@ -26,8 +26,3 @@ Repository ini berisi material analisis untuk proyek akhir (*Project Based Learn
 ## Ringkasan Hasil Utama
 * **Uji Simultan:** $F(3, 71) = 68,42$; $p < 0,001$; $R^2 = 0,743$ ($R^2_{\text{adj}} = 0,732$).
 * **Faktor Paling Dominan:** Biaya, promo, dan manfaat ($X_3$) merupakan pendorong utama kepuasan dan satu-satunya prediktor yang konsisten signifikan pada model transformasi ($p < 0,001$) maupun uji sensitivitas *robust* HC3 ($p < 0,001$).
-
-## Cara Menjalankan Kode
-1. Buka file `analisis_regresi.ipynb` melalui Google Colab.
-2. Unggah file `data/data_survei.csv` saat diminta pada sel pemuatan data.
-3. Jalankan seluruh sel (*Runtime → Run all*).
