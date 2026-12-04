@@ -1,6 +1,6 @@
 # Faktor Penentu Kepuasan Dompet Digital Mahasiswa Teknik
 Repository ini berisi material analisis untuk proyek akhir (*Project Based Learning*) mata kuliah **Statistika**, Program Studi Informatika, Fakultas Teknik, Universitas Sultan Ageng Tirtayasa.
-gjgjg
+
 ## Anggota Kelompok 10 (Kelas A26)
 1. **Aditiya Abimanyu** — NIM: `3337260061`
 2. **Fakhri Nauval** — NIM: `3337260011`
