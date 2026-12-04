@@ -1,0 +1,5 @@
+Uji,p,Keputusan
+Linearitas (RESET),0.3984665512690795,Terpenuhi
+Normalitas (Shapiro-Wilk),0.6425173284559198,Terpenuhi
+Homoskedastisitas (Breusch-Pagan),0.24051223156234472,Terpenuhi
+Autokorelasi (Breusch-Godfrey),0.17532461565294888,Terpenuhi

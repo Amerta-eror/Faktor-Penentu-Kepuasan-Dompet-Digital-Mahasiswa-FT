@@ -1,0 +1,16 @@
+Variabel,Item,r hitung,r tabel,Keputusan
+X1 Kemudahan penggunaan,X1_1,0.77,0.227,Valid
+X1 Kemudahan penggunaan,X1_2,0.874,0.227,Valid
+X1 Kemudahan penggunaan,X1_3,0.834,0.227,Valid
+X1 Kemudahan penggunaan,X1_4,0.721,0.227,Valid
+X2 Keamanan dan keandalan,X2_1,0.734,0.227,Valid
+X2 Keamanan dan keandalan,X2_2,0.718,0.227,Valid
+X2 Keamanan dan keandalan,X2_3,0.683,0.227,Valid
+"X3 Biaya, promo, dan manfaat",X3_1,0.806,0.227,Valid
+"X3 Biaya, promo, dan manfaat",X3_2,0.612,0.227,Valid
+"X3 Biaya, promo, dan manfaat",X3_3,0.716,0.227,Valid
+"X3 Biaya, promo, dan manfaat",X3_4,0.703,0.227,Valid
+Y Kepuasan,Y_1,0.714,0.227,Valid
+Y Kepuasan,Y_2,0.819,0.227,Valid
+Y Kepuasan,Y_3,0.842,0.227,Valid
+Y Kepuasan,Y_4,0.827,0.227,Valid
